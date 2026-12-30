@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """check_docs.py — AGENTS.md 与 rules/ 的硬指标门禁。
 
-机制承接以下文字条款（映射见 out/context-audit/01-盘点清单.md）：
+机制承接以下文字条款：
 - AGENTS.md §4 禁空词与模糊指代（进行/相关/其中/其）→ 禁词检查
 - AGENTS.md §4 句长上限（单句 <=50 字、<=2 分句）→ 句长/分句检查
 - AGENTS.md §1 硬指标门禁「断链」→ 断链检查

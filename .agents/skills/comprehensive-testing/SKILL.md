@@ -57,7 +57,7 @@ Use CT-MBT when state/path complexity is hard to reason about as a flat list: mu
 
 Minimum model: **states, allowed/important forbidden transitions, triggers, expected results, invariants, must-cover paths**.
 
-When triggered, **MUST read the CT-MBT section in `reference.md`**.
+When triggered, **MUST read the CT-MBT section in `techniques.md`**.
 
 ### 4. Prioritize
 Add tests only for distinct contracts, real boundaries/categories, important combinations, critical transitions/invariants, historical bugs, high-risk logic, user-critical paths, or realistic failure/recovery paths.
@@ -75,7 +75,7 @@ Reject coverage/count chasing, duplicates, private implementation assertions, tr
 | Fuzz | Robustness against difficult/untrusted input matters. |
 | Mutation | Test effectiveness itself needs evidence. |
 
-If non-obvious, **MUST read the relevant section in `reference.md`**.
+If non-obvious, **MUST read the relevant section in `techniques.md`**.
 
 ### 6. Harden
 Add the minimum tests needed. Each important test must state what behavior/boundary/transition/bug/risk it protects.
@@ -105,7 +105,7 @@ Report:
 
 ## Reference Loading Rules
 
-Read the relevant `reference.md` section when:
+Read the relevant `techniques.md` section when:
 
 - CTFL partition/boundary/condition analysis is non-obvious.
 - CT-MBT is triggered.
@@ -113,7 +113,7 @@ Read the relevant `reference.md` section when:
 - Minimal high-value coverage is unclear.
 - A formal/comprehensive regression audit is requested.
 
-Do not load the whole reference when one section is enough.
+Do not load the whole file when one section is enough.
 
 ## Red Flags
 
